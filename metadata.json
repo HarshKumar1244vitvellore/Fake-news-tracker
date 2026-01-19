@@ -1,0 +1,7 @@
+{
+  "name": "Harsh - Global Fake News Tracker",
+  "description": "An advanced misinformation visualization platform that crowdsources claims, verifies them using AI with Google Search grounding, and provides real-time trend dashboards.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
